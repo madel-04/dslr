@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.pytest_cache/
+weights.json
+houses.csv
+datasets/
+dataset_*.csv
+histogram.png
+scatter_plot.png
+pair_plot.png
